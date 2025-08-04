@@ -1,0 +1,27 @@
+# Different Cars Webpage
+
+This is a simple HTML, CSS, and JavaScript project developed as part of a web development internship program.
+
+## 📁 Files Included
+
+- index.html - Main webpage structure
+- styles.css - Styling for the webpage
+- script.js - JavaScript for interaction
+- README.md - Project instructions and details
+
+## 🌐 Features Implemented
+
+- Webpage about different types of cars: Sedan, SUV, Sports Car
+- Includes images, descriptions, and basic layout using CSS
+- A button that shows a fun fact using JavaScript alert
+
+## 🚀 How to Run
+
+1. Download and unzip the project folder.
+2. Open index.html in any browser.
+
+## 📚 Internship Task Mapping
+
+- ✅ *HTML* - Used for headings, paragraphs, images, and structure.
+- ✅ *CSS* - Styled sections, colors, layout, and responsive design.
+- ✅ *JavaScript* - Added a button with alert interaction.
